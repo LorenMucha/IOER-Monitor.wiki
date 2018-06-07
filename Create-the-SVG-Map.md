@@ -1,0 +1,1 @@
+![generate the SVG Map](https://cloudstore.zih.tu-dresden.de/index.php/apps/files/?dir=/I%C3%96R-Monitor/Diagramme&fileid=98685868#/I%C3%96R-Monitor/Diagramme/Generate%20SVG%20Map.png)
