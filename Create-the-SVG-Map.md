@@ -1,1 +1,1 @@
-![generate the SVG Map](https://cloudstore.zih.tu-dresden.de/index.php/s/A3pO4O94w94Omlq)
+![generate the SVG Map](https://cloudstore.zih.tu-dresden.de/index.php/apps/files_sharing/ajax/publicpreview.php?x=1680&y=603&a=true&file=Generate%2520SVG%2520Map.png&t=A3pO4O94w94Omlq&scalingup=0)
