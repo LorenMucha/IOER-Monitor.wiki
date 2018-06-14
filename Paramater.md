@@ -1,3 +1,4 @@
+Die folgenden Parameter werden von der Anwendung aus der URL ausgelesen und anschließend die gewünschte Karte visualisiert:
 + **opacity**: Gibt die Sichtbarkeit der Indikatorkarten an
 + **zoom**: der durch den Nutzer gesetzte Zoom wird mit diesem Parameter gespeichert
 + **lat**: Latitude (EPSG: 4326)
@@ -15,3 +16,4 @@
   + ***manuell*** durch den Nutzer festgelegt
 + **rasterweite**: Die gesetzte Rasterweite (Int Wert welcher auf den Wert im _Jahre Array_ verweist) [100m, 500m, 1000m, 5000m, 10000m]
 
+Beispiel: [https://monitor.ioer.de/monitor_test/?opacity=0.8&raeumliche_gliederung=gebiete&zoom=8&lat=50.92900693240737&lng=9.755859375000002&baselayer=topplus&ind=S11RG&time=2017&raumgl=bld&klassifizierung=gleich&klassenanzahl=7&darstellung=auto&rasterweite=0&](https://monitor.ioer.de/monitor_test/?opacity=0.8&raeumliche_gliederung=gebiete&zoom=8&lat=50.92900693240737&lng=9.755859375000002&baselayer=topplus&ind=S11RG&time=2017&raumgl=bld&klassifizierung=gleich&klassenanzahl=7&darstellung=auto&rasterweite=0&)
