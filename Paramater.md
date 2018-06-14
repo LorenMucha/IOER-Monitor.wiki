@@ -13,5 +13,5 @@
 + **darstellung**: 
   + ***auto***:automatisch generierte Klassen
   + ***manuell*** durch den Nutzer festgelegt
-+ **rasterweite**: Die gesetzte Rasterweite (Int wert welcher auf den Wert im _Jahre Array_ verweist)
++ **rasterweite**: Die gesetzte Rasterweite (Int Wert welcher auf den Wert im _Jahre Array_ verweist) [100m, 500m, 1000m, 5000m, 10000m]
 
