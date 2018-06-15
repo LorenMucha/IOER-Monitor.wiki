@@ -7,6 +7,8 @@ Die folgenden Parameter werden von der Anwendung aus der URL ausgelesen und ansc
 + **ind**: Indikator ID
 + **time**: Der gewählte Zeitschnitt
 + **raumgl**: Die gesetzte Raumgliederung
++ **ags_array**: Wenn der Nutzer eine Auswahl spezifischer Gebiete getroffen hat, werden diese als AGS gespeichert
++ **raumgl_fein**: Falls eine erneute Feingliederung der Gebietskulissen erfolgte, wird diese hier hinterlegt
 + **klassifizierung**: Die Klassifizierung der Indikatorkarte 
   + ***haeufigkeit***:Gleiche Klassenbesetzung
   + ***gleich***: Gleiche Klassenbreite
