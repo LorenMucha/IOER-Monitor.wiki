@@ -18,4 +18,3 @@ Die folgenden Parameter werden von der Anwendung aus der URL ausgelesen und ansc
   + ***manuell*** durch den Nutzer festgelegt
 + **rasterweite**: Die gesetzte Rasterweite (Int Wert welcher auf den Wert im _Jahre Array_ verweist) [100m, 500m, 1000m, 5000m, 10000m]
 
-Beispiel: [https://monitor.ioer.de/monitor_test/?opacity=0.8&raeumliche_gliederung=gebiete&zoom=9&lat=50.93679633595941&lng=13.455505371093752&baselayer=topplus&ind=S11RG&time=2017&raumgl=bld&klassifizierung=gleich&klassenanzahl=7&darstellung=auto&rasterweite=0&ags_array=14&raumgl_fein=krs&](https://monitor.ioer.de/monitor_test/?opacity=0.8&raeumliche_gliederung=gebiete&zoom=9&lat=50.93679633595941&lng=13.455505371093752&baselayer=topplus&ind=S11RG&time=2017&raumgl=bld&klassifizierung=gleich&klassenanzahl=7&darstellung=auto&rasterweite=0&ags_array=14&raumgl_fein=krs&)
