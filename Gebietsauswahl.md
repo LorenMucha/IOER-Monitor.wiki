@@ -1,18 +1,19 @@
 ![Gebietsauswahl](images/gebietsauswahl.png)
 ### Parameter
-Über den Paramter _**gebietsauswahl**_ stehen folgende Paramter zur Verfügung:
+Über das Objekt _**gebietsauswahl**_ stehen folgende Paramter zur Verfügung:
 
 | Paramter    | Beschreibung |
 |-------------| -------------|
 | **mapLayer**| Array in welchem die zur Karte hinzugefügten Gebiete gespeichert werden |
 |**mapLayerGrund**| Array in welchem die zur Karte hinzugefügten Layer der Grundaktualität gespeichert werden, diese werden automatisch generiert |
 | **addedAGS** | Array in welchem die entsprechenden AGS der Auswahl gespeichert werden |
+| **paramter**| URL Parameter, welcher die durch den Nutzer ausgewählten Gebiete-getrennt durch ein Komm speichert | 
 
 ### Funktionen
 
 |  Funktion |  Paramter | Beschreibung |
 |-------------| -----------|-----------|
-| ** getDOMObject**| | Gibt den JQuery Paramter zurück |
+| **getDOMObject**| | Gibt den JQuery Paramter zurück |
 | **getContainer**| | Gibt das HTML Element zurück |
 | **setMapLayer**| Array | setzt den Paramter **mapLayer** neu |
 | **setMapLayerGrund** | Array | setzt den Paramter **mapLayerGrund** neu |
@@ -20,4 +21,10 @@
 | **getMapLayer** | | gibt den Paramter **mapLayer** zurück |
 | **getMapLayerGrund** | | gibt den Paramter **mapLayerGrund** zurück |
 | **getAddedAGS** | | gibt den Paramter **addedAGS** zurück |
-| **init** | | Diese Funktion prüft ob das Menü noch nicht initialisiert wurde, indem geschaut wird, wie viele _Tags_ bereits vorhanden sind (Funktion **countTags**). Sind keine Vohanden, erfolgt die initialisierung. <br> 1. **fill** <br/> 2. **extent**: hier wird die Klasse **dropdown** der JS-Bibliothek [SemanticUI](https://semantic-ui.com/) verwendet, um das hinzufügen (**onAdd**) und entfernen (**onRemove**) zu realisieren. |
+| **init** | | Diese Funktion prüft ob das Menü noch nicht initialisiert wurde, indem geschaut wird, wie viele _Tags_ vorhanden sind (Funktion **countTags**). Sind keine Vohanden, erfolgt die Initialisierung. <br><hr/> 1. **fill**: (siehe Funktion _fill_) <br/> 2. **bind**: hier wird die Klasse **dropdown** der JS-Bibliothek [SemanticUI](https://semantic-ui.com/) referenziert, um das hinzufügen (**onAdd**) und entfernen (**onRemove**) von Gebieten zu realisieren. |
+|**addSelectedLayersToMap**| | Fügt das ausgewählte Gebiet der Karte hinzu, diese Funktion wird beim wählen einer Gebietseinheit ausgelöst|
+|**removeSelectedLayersFromMap**| ags | entfernt anhand des übergebenen _ags_ das Gebiet aus der Karte. Wird beim entfernen aus den Dropdown ausgelöst|
+|**fill**| | füllt das Dropwdown durch parsen des _indikatorJSON.getJSONFile()_, dabei werden alle Gebiete **alphapetisch** sortiert und dem Dropdown **hinzugefügt**|
+|**clear**| | diese Funktion leert **nur** das Dropdown Menü|
+|**countTags**| | es werden alle gewählten Gebiete (Tags im Dropdown Menü) gezählt und als **Integer** zurückgegeben|
+|**getSelectionAsString**| | gibt alle Namen der gewählten Gebiete, Komma-getrennt , als **String** zurück|
