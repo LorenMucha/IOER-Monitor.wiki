@@ -2,5 +2,7 @@
 # Frontend
 #### Menü (menu.js)
 * [Gebietsauswahl](Gebietsauswahl "wikilink")
-#### ioer_layer.js
+#### IÖR Layer (ioer_layer.js)
 * [Style GeoJSON](StyleGeoJSON "wikilink")
+#### URL-Paramter (urlparamter.js)
+* [Url Paramter](Urlparameter "wikilink")
