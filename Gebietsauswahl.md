@@ -1,4 +1,9 @@
-![Gebietsauswahl](images/gebietsauswahl.png)
+![Gebietsauswahl](images/uml_gebietsauswahl.png)
+____
+### Beschreibung
+![Image](images/gebietsauswahl.png)
+
+Das Menü dient dem Nutzer dazu, die gewünschte Räumliche Gliederung für das gesamte Bundesgebiet festzulegen.
 ### Parameter
 Über das Objekt _**gebietsauswahl**_ stehen folgende Paramter zur Verfügung:
 
@@ -14,6 +19,9 @@
 |  Funktion |  Paramter | Beschreibung |
 |-------------| -----------|-----------|
 | **getDOMObject**| | Gibt den JQuery Paramter zurück |
+|**getParameter**| |siehe [Url Paramter](Urlparameter "wikilink") |
+|**setParameter**| value | siehe [Url Paramter](Urlparameter "wikilink")|
+|**updateParamter**| value| siehe [Url Paramter](Urlparameter "wikilink")|
 | **getContainer**| | Gibt das HTML Element zurück |
 | **setMapLayer**| Array | setzt den Paramter **mapLayer** neu |
 | **setMapLayerGrund** | Array | setzt den Paramter **mapLayerGrund** neu |
