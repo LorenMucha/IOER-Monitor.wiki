@@ -2,7 +2,7 @@
 ### Beschreibung
 ![Legende](images/legende.png)  
 
-Dieses Element stellt alle relevanten Informationen zu dem von Nutzer gewählten Indikator bereit. Über den den Datenalter Button kann sich der Nutzer das Datenalter als Karte darstellen lassen.
+Dieses Element stellt alle relevanten Informationen zu dem von Nutzer gewählten Indikator bereit. Über den Datenalter Button kann sich der Nutzer das Datenalter als Karte darstellen lassen.
 Das Objekt wird über **legende** aufgerufen.
 
 ### Funktionen
