@@ -20,18 +20,18 @@ Das Menü dient dem Nutzer dazu, die gewünschte Räumliche Gliederung für das 
 |-------------| -----------|-----------|
 | **getDOMObject**| | Gibt den JQuery Paramter zurück |
 |**getParameter**| |siehe [Url Paramter](Urlparameter "wikilink") |
-|**setParameter**| value | siehe [Url Paramter](Urlparameter "wikilink")|
-|**updateParamter**| value| siehe [Url Paramter](Urlparameter "wikilink")|
+|**setParameter**| String:value | siehe [Url Paramter](Urlparameter "wikilink")|
+|**updateParamter**| String:value| siehe [Url Paramter](Urlparameter "wikilink")|
 | **getContainer**| | Gibt das HTML Element zurück |
-| **setMapLayer**| Array | setzt den Paramter **mapLayer** neu |
-| **setMapLayerGrund** | Array | setzt den Paramter **mapLayerGrund** neu |
-| **setAddedAGS** | Array | setzt den Paramter **addedAGS** neu |
+| **setMapLayer**| Array:array | setzt den Paramter **mapLayer** neu |
+| **setMapLayerGrund** | Array:array | setzt den Paramter **mapLayerGrund** neu |
+| **setAddedAGS** | Array:array | setzt den Paramter **addedAGS** neu |
 | **getMapLayer** | | gibt den Paramter **mapLayer** zurück |
 | **getMapLayerGrund** | | gibt den Paramter **mapLayerGrund** zurück |
 | **getAddedAGS** | | gibt den Paramter **addedAGS** zurück |
 | **init** | | Diese Funktion prüft ob das Menü noch nicht initialisiert wurde, indem geschaut wird, wie viele _Tags_ vorhanden sind (Funktion **countTags**). Sind keine Vohanden, erfolgt die Initialisierung. <br><hr/> 1. **fill**: (siehe Funktion _fill_) <br/> 2. **bind**: hier wird die Klasse **dropdown** der JS-Bibliothek [SemanticUI](https://semantic-ui.com/) referenziert, um das hinzufügen (**onAdd**) und entfernen (**onRemove**) von Gebieten zu realisieren. |
 |**addSelectedLayersToMap**| | Fügt das ausgewählte Gebiet der Karte hinzu, diese Funktion wird beim wählen einer Gebietseinheit ausgelöst|
-|**removeSelectedLayersFromMap**| ags | entfernt anhand des übergebenen _ags_ das Gebiet aus der Karte. Wird beim entfernen aus den Dropdown ausgelöst|
+|**removeSelectedLayersFromMap**| Integer:ags | entfernt anhand des übergebenen _ags_ das Gebiet aus der Karte. Wird beim entfernen aus den Dropdown ausgelöst|
 |**fill**| | füllt das Dropwdown durch parsen des _indikatorJSON.getJSONFile()_, dabei werden alle Gebiete **alphapetisch** sortiert und dem Dropdown **hinzugefügt**|
 |**clear**| | diese Funktion leert **nur** das Dropdown Menü|
 |**countTags**| | es werden alle gewählten Gebiete (Tags im Dropdown Menü) gezählt und als **Integer** zurückgegeben|
