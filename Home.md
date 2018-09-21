@@ -5,6 +5,7 @@
 #### Legende (legende.js)
 * [Legende](Legende "wikilink")
 #### Menü (menu.js)
+* [Räumliche Analyseebene](Raeumliche-Analyseebene "wikilink")
 * [Gebietsauswahl](Gebietsauswahl "wikilink")
 #### Slider (slider.js)
 * [Transparenz-Slider](Transparenz-Slider "wikilink")
