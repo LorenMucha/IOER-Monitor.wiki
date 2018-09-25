@@ -5,4 +5,3 @@ Pips sind die generierten Beschriftungen der Slider. Desweitern sind Sie dafür 
 |  Funktion |  Paramter | Beschreibung |
 |-------------| -----------|-----------|
 |**set**| slider,values|Für den gesetzten _Slider_, werden die Beschriftungen anhand der **values** automatisch unterhalb hinzugefügt.|
-# TEST
