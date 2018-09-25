@@ -1,6 +1,6 @@
 ![UML](images/uml_style.png)
 
-Diese Klasse übernimmt die farbliche Gestaltung der generierten JSON. Dabei wird die entsprechende Farbe aus der Klasse [Klassengrenze](Klassengrenze.md "wikilink") geholt.
+Diese Klasse übernimmt die farbliche Gestaltung der generierten JSON. Dabei wird die entsprechende Farbe aus der Klasse [Klassengrenze](Klassengrenzen.md "wikilink") geholt.
 ### Paramter
 | Paramter | Beschreibung |
 |----------|----------------|
