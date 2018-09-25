@@ -13,6 +13,8 @@ Mit diesem Menu kann der Nutzer die gewünschte Raumgliederung für die gesamte 
 + Stadtteile (stt)
 + Gemeinden (gem)
 
+Es ist ein GUI-Element der [Toolbar](Toolbar "wikilink").
+
 ### Parameter
 Über das Objekt _**raeumliche_analyseebene**_ stehen folgende Parameter zur Verfügung:
 
