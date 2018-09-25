@@ -24,10 +24,10 @@ Das Menü dient dem Nutzer dazu, dem Nutzer die Möglichkeit zu geben seine getr
 | **getContainer**| | Gibt das HTML Element zurück |
 | **setMapLayer**| Array:array | setzt den Paramter **mapLayer** neu |
 | **setMapLayerGrund** | Array:array | setzt den Paramter **mapLayerGrund** neu |
-| **setAddedAGS** | Array:array | setzt den Paramter **addedAGS** neu |
+| **setSelection** | Array:array | setzt den Paramter **addedAGS** neu, damit werden die gesetzten Tags des Menüs aktualisiert. |
 | **getMapLayer** | | gibt den Paramter **mapLayer** zurück |
 | **getMapLayerGrund** | | gibt den Paramter **mapLayerGrund** zurück |
-| **getAddedAGS** | | gibt den Paramter **addedAGS** zurück |
+| **getSelection** | | gibt den Paramter **addedAGS** zurück, also die vom Nutzer gewählten Gebietseinheiten, welche als Tags dargestellt sind. |
 | **init** | | Diese Funktion prüft ob das Menü noch nicht initialisiert wurde, indem geschaut wird, wie viele _Tags_ vorhanden sind (Funktion **countTags**). Sind keine Vohanden, erfolgt die Initialisierung. <br><hr/> 1. **fill**: (siehe Funktion _fill_) <br/> 2. **bind**: hier wird die Klasse **dropdown** der JS-Bibliothek [SemanticUI](https://semantic-ui.com/) referenziert, um das hinzufügen (**onAdd**) und entfernen (**onRemove**) von Gebieten zu realisieren. |
 |**addSelectedLayersToMap**| | Fügt das ausgewählte Gebiet der Karte hinzu, diese Funktion wird beim wählen einer Gebietseinheit ausgelöst.|
 |**removeSelectedLayersFromMap**| Integer:ags | entfernt anhand des übergebenen _ags_ das Gebiet aus der Karte. Wird beim entfernen aus den Dropdown ausgelöst|
