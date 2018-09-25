@@ -7,6 +7,7 @@ Dieses Objekt behandelt die Verwaltung der Klassengrenze, welche angibt welche f
 | Paramter | Beschreibung |
 | -------- | ------------ |
 | **klassen**:Object |alle Klassen und deren farbliche Ausprägung als JSON-Objekt |
+
 Beispiel für ein generiertes **_klassen_**-JSON Objekt:
 ```json
 [{
