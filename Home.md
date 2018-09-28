@@ -4,6 +4,8 @@
 * [Styles](Styles "wikilink")
 #### Legende (legende.js)
 * [Legende](Legende "wikilink")
+#### Map Controller (map_controller.js)
+* [Split Map](Raster-Split "wikilink")
 #### Menü (menu.js)
 * [Räumliche Visualisierung](Raeumliche-Visualisierung "wikilink")
 * [Räumliche Analyseebene](Raeumliche-Analyseebene "wikilink")
