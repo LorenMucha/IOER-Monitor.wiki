@@ -2,7 +2,7 @@
 ### Beschreibung
 ![Split Map](images/raster-split.png)
 Mit diesem Element wird die Karte in zwei Teile geteilt, um Indikatoren miteinander vergleichen zu können.
-Über ein Auswahlmenü, erfolgt die Parametrisierung und hinzufügen der rechten Karte. Die Legende passt sich dynamisch an die Auswahl an. Die Funktion steht nur für den Rastermodus zur Verfügung.
+Über ein Auswahlmenü erfolgt die Parametrisierung und hinzufügen der rechten Karte. Die Legende passt sich dynamisch an die Auswahl an. Die Funktion steht nur für den Rastermodus zur Verfügung.
 Über _raster_split_ wird das Objekt aufgerufen, welches das _dialogObject_ beinhaltet. Diese Objekt übernimmt die Steuerung des gesamten Auswahlprozesses, wohingegen _raster_split_ die Karte über einen Slider teilt.
 ### Paramter
 #### raster_split
