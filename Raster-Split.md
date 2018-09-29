@@ -31,4 +31,12 @@ Mit diesem Element wird die Karte in zwei Teile geteilt, um Indikatoren miteinan
 |-------------| -----------|-----------|
 |**getContainerObject**| |gibt das gesamte Dialogobjekt als JQuery Element zurück|
 |**getDropdownDDMObject**| | gibt das für die Auswahl des Indikators zurständige Dropdown Menü zurück|
-->**TODO**: andere Funktionen beschreiben
+|**getTimeSliderSOMObject**| |gibt den Zeitslider als JQuery-Objekt zurück|
+|**getSpatialSliderDOMObject**| gibt den Auswahlslider der Rasterweite als JQuery-Objekt zurück|
+|**openDialog**| |diese Funktion öffnet den Auswahl-Dialog und setzt alle notwendigen Callbacks der Dropdown Menüs, welche Hauptsächlich die jeweiligen Inhalte lädt. <ul><li>_InitElements()_ bei der Indikatorauswahl</li><li>_setLegende()_ bei den anderen Auswahl-Elementen</li></ul>|
+|**initElements**| |setzt die Auswahlwerte des _Time-_ und _Rasterweite-Sliders_ anhand der vom Server empfangenen Möglichkeiten, für den Ausgewählten Indikator|
+|** setLegende**| |erstellt für jede Auswahl die Legende, anhand vom Server empfangenen Daten|
+|**getSettings**| |gibt die Nutzerauswahl als Objekt zurück. </br>
+ˋˋˋjson
+{"kat":kat,"ind":ind,"ind_text":ind_text,"time":time,"raumgl":raumgl_set,"klassifizierung":klassifizierung,"klassenanzahl":klassenanzahl}
+ˋˋˋ|
